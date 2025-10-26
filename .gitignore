@@ -1,0 +1,80 @@
+# ------------------------------------
+# 1. DEPENDENCIES & COMPILATION
+# ------------------------------------
+
+# Node.js dependencies
+/node_modules
+
+# Compiled JavaScript output (from TypeScript)
+/dist
+/build
+/out
+/lib
+
+# TypeScript cache file
+.tsbuildinfo
+
+# ------------------------------------
+# 2. LOGS, TEMP FILES, & OS
+# ------------------------------------
+
+# Logs and debug files
+npm-debug.log
+*.log
+.npm
+
+# Temporary files created by various editors/OS
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+
+# Environment variable files
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# ------------------------------------
+# 3. NPM / YARN / LOCK FILES
+# ------------------------------------
+
+# npm and yarn artifacts
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ------------------------------------
+# 4. IDE and Editor Directories
+# ------------------------------------
+
+# VS Code settings
+.vscode/
+
+# IntelliJ / WebStorm / IDEA
+.idea/
+
+# Sublime Text files
+*.sublime-project
+*.sublime-workspace
+
+# ------------------------------------
+# 5. TEST/COVERAGE REPORTS
+# ------------------------------------
+
+# Jest/Mocha/Vitest coverage reports
+/coverage
+/.nyc_output
+/test-results
+
+# E2E test artifacts (Playwright/Cypress)
+/playwright-report
+/cypress/videos
+/cypress/screenshots
+
+# ------------------------------------
+# 6. MISC. ARTIFACTS
+# ------------------------------------
+
+# Dependency audit reports
+report.html
